@@ -1,0 +1,47 @@
+﻿<?xml version="1.0" encoding="utf-8" ?>
+<ContentPage xmlns="http://schemas.microsoft.com/dotnet/2021/maui"
+             xmlns:x="http://schemas.microsoft.com/winfx/2009/xaml"
+             x:Class="TdeDistancia2Pontos.MainPage">
+
+    <ScrollView>
+        <VerticalStackLayout
+            Padding="30,0"
+            Spacing="25">
+            <Label
+                Text="Cálculo da Distância entre Dois Pontos"
+                FontAttributes="Bold"
+                FontSize="32"
+                HorizontalOptions="Center" />
+
+            <Entry
+                x:Name="entryX1"
+                Placeholder="Digite a coordenada X1"
+                Keyboard="Numeric" />
+
+            <Entry
+                x:Name="entryY1"
+                Placeholder="Digite a coordenada Y1"
+                Keyboard="Numeric" />
+
+            <Entry
+                x:Name="entryX2"
+                Placeholder="Digite a coordenada X2"
+                Keyboard="Numeric" />
+
+            <Entry
+                x:Name="entryY2"
+                Placeholder="Digite a coordenada Y2"
+                Keyboard="Numeric" />
+
+            <Button
+                Text="Calcular Distância"
+                Clicked="Button_Clicked" />
+
+            <Label
+                x:Name="labelResultado"
+                FontSize="24"
+                HorizontalOptions="Center" />
+        </VerticalStackLayout>
+    </ScrollView>
+
+</ContentPage>
